@@ -518,5 +518,25 @@
     "players": "Nuevo",
     "difficulty": "Media",
     "accent": "#eab308"
+  },
+  {
+    "id": "dino-rush-ufnm",
+    "title": "Dino Rush",
+    "tagline": "El juego clasico del dinosaurio pero 3D",
+    "description": "El juego clasico del dinosaurio pero 3D",
+    "longDescription": "El juego clasico del dinosaurio pero 3D",
+    "cover": "/games/community/dino-rush-ufnm.jpg",
+    "url": "https://silverlinegames.github.io/dino_rush/",
+    "categories": [
+      "Acción"
+    ],
+    "tags": [
+      "Acción",
+      "Comunidad"
+    ],
+    "rating": 4.6,
+    "players": "Nuevo",
+    "difficulty": "Media",
+    "accent": "#ec4899"
   }
 ]
