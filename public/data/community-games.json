@@ -498,5 +498,25 @@
     "players": "Nuevo",
     "difficulty": "Media",
     "accent": "#a78bfa"
+  },
+  {
+    "id": "terra-smash-h51g",
+    "title": "Terra Smash",
+    "tagline": "Videojuego de destruccion en gran masa",
+    "description": "Videojuego de destruccion en gran masa",
+    "longDescription": "Videojuego de destruccion en gran masa",
+    "cover": "/games/community/terra-smash-h51g.jpg",
+    "url": "https://silverlinegames.github.io/terrasmash/",
+    "categories": [
+      "Acción"
+    ],
+    "tags": [
+      "Acción",
+      "Comunidad"
+    ],
+    "rating": 4.8,
+    "players": "Nuevo",
+    "difficulty": "Media",
+    "accent": "#eab308"
   }
 ]
