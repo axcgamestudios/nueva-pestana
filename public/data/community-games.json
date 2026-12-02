@@ -538,5 +538,25 @@
     "players": "Nuevo",
     "difficulty": "Media",
     "accent": "#ec4899"
+  },
+  {
+    "id": "sector-09-atomo-rojo-kpaz",
+    "title": "SECTOR 09: Atomo Rojo",
+    "tagline": "descubre los impostores",
+    "description": "descubre quienes son ilegales y contaminan",
+    "longDescription": ".",
+    "cover": "/games/community/sector-09-atomo-rojo-kpaz.jpg",
+    "url": "https://nflowstudios.github.io/AtomoRojo/",
+    "categories": [
+      "Casual"
+    ],
+    "tags": [
+      "Casual",
+      "Comunidad"
+    ],
+    "rating": 4.7,
+    "players": "Nuevo",
+    "difficulty": "Media",
+    "accent": "#a78bfa"
   }
 ]
