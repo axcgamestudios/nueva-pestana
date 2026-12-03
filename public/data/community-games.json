@@ -558,5 +558,25 @@
     "players": "Nuevo",
     "difficulty": "Media",
     "accent": "#a78bfa"
+  },
+  {
+    "id": "prop-hunt-hw4j",
+    "title": "Prop Hunt",
+    "tagline": "goihjfwef",
+    "description": "goihjfwef",
+    "longDescription": "goihjfwef Un juego de la comunidad de axcgames: juega al instante en tu navegador, sin descargas.",
+    "cover": "/games/community/prop-hunt-hw4j.jpg",
+    "url": "https://silverlinegames.github.io/hideaway/",
+    "categories": [
+      "Acción"
+    ],
+    "tags": [
+      "Acción",
+      "Comunidad"
+    ],
+    "rating": 4.7,
+    "players": "Nuevo",
+    "difficulty": "Media",
+    "accent": "#a78bfa"
   }
 ]
