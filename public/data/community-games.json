@@ -638,5 +638,25 @@
     "players": "Nuevo",
     "difficulty": "Media",
     "accent": "#22c55e"
+  },
+  {
+    "id": "tetris-rszf",
+    "title": "tetris",
+    "tagline": "tetris",
+    "description": "tetris",
+    "longDescription": "tetris Un juego de la comunidad de axcgames: juega al instante en tu navegador, sin descargas.",
+    "cover": "/games/community/tetris-rszf.jpg",
+    "url": "https://nflowstudios.github.io/tetris/",
+    "categories": [
+      "Casual"
+    ],
+    "tags": [
+      "Casual",
+      "Comunidad"
+    ],
+    "rating": 4.9,
+    "players": "Nuevo",
+    "difficulty": "Media",
+    "accent": "#ec4899"
   }
 ]
