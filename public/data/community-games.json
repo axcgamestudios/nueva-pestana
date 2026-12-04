@@ -578,5 +578,25 @@
     "players": "Nuevo",
     "difficulty": "Media",
     "accent": "#a78bfa"
+  },
+  {
+    "id": "tron-ares-l74t",
+    "title": "Tron Ares",
+    "tagline": "tron ares",
+    "description": "tron ares",
+    "longDescription": "tron ares Un juego de la comunidad de axcgames: juega al instante en tu navegador, sin descargas.",
+    "cover": "/games/community/tron-ares-l74t.jpg",
+    "url": "https://silverlinegames.github.io/tron/",
+    "categories": [
+      "Carreras"
+    ],
+    "tags": [
+      "Carreras",
+      "Comunidad"
+    ],
+    "rating": 4.8,
+    "players": "Nuevo",
+    "difficulty": "Media",
+    "accent": "#38bdf8"
   }
 ]
