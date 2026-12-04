@@ -618,5 +618,25 @@
     "players": "Nuevo",
     "difficulty": "Media",
     "accent": "#ec4899"
+  },
+  {
+    "id": "snake-2wju",
+    "title": "Snake",
+    "tagline": "snake",
+    "description": "snake",
+    "longDescription": "snake",
+    "cover": "/games/community/snake-2wju.jpg",
+    "url": "https://axcgamestudios2.github.io/snake/",
+    "categories": [
+      "Casual"
+    ],
+    "tags": [
+      "Casual",
+      "Comunidad"
+    ],
+    "rating": 4.9,
+    "players": "Nuevo",
+    "difficulty": "Media",
+    "accent": "#22c55e"
   }
 ]
