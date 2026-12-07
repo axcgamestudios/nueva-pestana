@@ -658,5 +658,25 @@
     "players": "Nuevo",
     "difficulty": "Media",
     "accent": "#ec4899"
+  },
+  {
+    "id": "chess-sili",
+    "title": "Chess",
+    "tagline": "un juego chess",
+    "description": "un juego chess",
+    "longDescription": "un juego chess Un juego de la comunidad de axcgames: juega al instante en tu navegador, sin descargas.",
+    "cover": "/games/community/chess-sili.jpg",
+    "url": "https://axcgamestudios2.github.io/chess/",
+    "categories": [
+      "Casual"
+    ],
+    "tags": [
+      "Casual",
+      "Comunidad"
+    ],
+    "rating": 4.6,
+    "players": "Nuevo",
+    "difficulty": "Media",
+    "accent": "#22c55e"
   }
 ]
